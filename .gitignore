@@ -1,0 +1,19 @@
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local validation and development artifacts
+__pycache__/
+*.py[cod]
+*.log
+
+# Generated packages and compiled translations
+*.mo
+*.tar
+*.tar.gz
+*.zip

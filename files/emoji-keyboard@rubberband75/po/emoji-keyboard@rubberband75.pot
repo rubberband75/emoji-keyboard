@@ -1,0 +1,91 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR rubberband75
+# This file is distributed under the same license as the emoji-keyboard@rubberband75 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: emoji-keyboard@rubberband75 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-applets/"
+"issues\n"
+"POT-Creation-Date: 2026-07-27 13:21-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: files/emoji-keyboard@rubberband75/applet.js:380
+#, javascript-format
+msgid "%d search result"
+msgid_plural "%d search results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:51
+msgid "Activities & Events"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:48
+msgid "Animals & Nature"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:88
+msgid "Emoji Keyboard"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:54
+msgid "Flags"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:49
+msgid "Food & Drink"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:155
+msgid "Loading emoji…"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:408
+msgid "No emoji found"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:52
+msgid "Objects"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:47
+msgid "People"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:45
+msgid "Recent"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:116
+msgid "Search emoji"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:46
+msgid "Smileys & Emotions"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:53
+msgid "Symbols"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:50
+msgid "Travel & Places"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:333
+msgid "Unable to load the emoji catalog"
+msgstr ""
+
+#: files/emoji-keyboard@rubberband75/applet.js:407
+msgid "Your recently used emoji will appear here"
+msgstr ""
